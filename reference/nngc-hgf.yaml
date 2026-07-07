@@ -4,7 +4,9 @@ x-stoplight:
 info:
   title: nngc hgf
   version: '1.0'
-  description: lv bfhgffugvvh
+  description: |-
+    lv bfhgffugvvhhczhdfh ggdd
+    fhd chfdty.
 servers:
   - url: 'http://localhost:3000'
 paths:
